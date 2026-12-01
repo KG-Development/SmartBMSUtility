@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "lastUpdated": "2026-08-27",
+  "lastUpdated": "2026-12-01",
   "maintainer": "Kühner & Gehrke Development UG",
   "reportUrl": "https://smartbmsutility.com/contact/",
   "statusValues": {
@@ -194,7 +194,7 @@
     {
       "id": "mjbsan",
       "name": "Mjbsan",
-      "bms": "unknown",
+      "bms": "JBD",
       "status": "supported",
       "source": "user-report",
       "lastVerified": "2026-08-26",
